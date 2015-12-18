@@ -15,5 +15,6 @@ https://www.zenhub.io/
 - git clone https://github.com/UlyseoCorp/Ulyseo.git
 - importer projet dans eclipse: File => Import => Existing maven project => (*) => Finish
 - importer les pref eclipse (https://github.com/UlyseoCorp/Tools/blob/master/eclipse.epf)
+- Click droit => Run as => Spring Boot App
 
 Et c'est partit!! :)
