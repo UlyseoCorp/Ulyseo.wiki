@@ -1,10 +1,22 @@
-### Travis
-Serveur d'intégration conitnue <br>
-https://travis-ci.org/UlyseoCorp/Ulyseo <br>
-
-### Travis
-Serveur d'intégration conitnue <br>
-https://travis-ci.org/UlyseoCorp/Ulyseo <br>
 ### Heroku
 Serveur de dev <br>
 http://ulyseodev.herokuapp.com <br>
+
+### Travis
+Serveur d'intégration continue <br>
+ - Lance le build
+ - Lance les tests
+ - Envoi sur Heroku
+https://travis-ci.org/UlyseoCorp/Ulyseo <br>
+
+### Coveralls
+Couverture des tests pour le code <br>
+https://coveralls.io/github/UlyseoCorp/Ulyseo <br>
+
+### Spring Boot
+Framework <br>
+http://projects.spring.io/spring-boot/ <br>
+
+### Thymeleaf
+Templating <br>
+http://www.thymeleaf.org/doc/tutorials/2.1/thymeleafspring.html <br>
