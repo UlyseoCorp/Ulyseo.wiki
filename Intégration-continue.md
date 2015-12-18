@@ -6,5 +6,5 @@ Et donc de vérifier pour chaque pull request:
 - Toujours avoir 80% de couverture de code mini
 - Que le code compile bien
 
-Travis: https://travis-ci.org/UlyseoCorp/Ulyseo
+Travis: https://travis-ci.org/UlyseoCorp/Ulyseo <br>
 Coveralls: https://coveralls.io/github/UlyseoCorp/Ulyseo
