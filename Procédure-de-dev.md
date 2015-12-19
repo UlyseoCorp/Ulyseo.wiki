@@ -1,8 +1,9 @@
-- Trouver une tache à faire (https://github.com/UlyseoCorp/Ulyseo/issues#boards) 
+- Trouver une tache à faire (issue : https://github.com/UlyseoCorp/Ulyseo/issues#boards) 
 - Se l'assigner
 - Créer sa branche
 - Faire le dev
 - Faire le push et la pull request
 - Vérifier que travis passe la compilation et les tests (80%)
 - Merge sa branche sur dev
+- Fermer l'issue
 - Etre heureux
