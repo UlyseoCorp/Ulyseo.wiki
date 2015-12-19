@@ -17,22 +17,25 @@ git checkout 1-createIdentification <br />
 git add . (ou --all si suppressions) <br /> 
 git commit -am "changement #1" <br />
 
-### On push et merge
+### On push sur github
 git push origin 1-createIdentification <br />
+
+### Pullrequest
+On va sur https://github.com/UlyseoCorp/Ulyseo <br /> 
+On créer la pull request de sa branche (elle apparait automatiquement en orange normallement après le push d'une branche) <br /> 
+On vérifie que les jobs travis soit ok <br /> 
+On merge automatiquement si pas de conflits<br /> 
+
+### Si il y a des conflits: on merge manuellement
+#### Le merge
 git checkout dev <br />
 git fetch <br />
 git pull origin dev <br />
 git merge 1-createIdentification <br />
-
-### Si il y a des conflits
+#### La résolution des conflits
 On clic droit sur le projet dans eclipse, puis team > merge tool <br />
 On résoud les conflits <br />
 git add . <br />
 git commit -am  "merge solve #1" <br />
 git push<br />
 
-## Pullrequest
-On va sur https://github.com/UlyseoCorp/Ulyseo <br /> 
-On créer la pull request de sa branche (elle apparait automatiquement en vert normallement) <br /> 
-On vérifie que travis soit ok <br /> 
-On merge <br /> 
