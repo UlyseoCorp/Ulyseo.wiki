@@ -27,12 +27,12 @@ http://www.thymeleaf.org/doc/tutorials/2.1/thymeleafspring.html <br>
 
 ### Bootstrap
 Style <br>
-http://getbootstrap.com/
+http://getbootstrap.com/  <br>
 
 ### ZenHub
 Plugin navigateur pour voir les issues sous forme de board <br>
-https://www.zenhub.io/
+https://www.zenhub.io/  <br>
 
 ### Firebug
 Plugin Firefox pour voir les bugs js, html... <br>
-https://addons.mozilla.org/fr/firefox/addon/firebug/
+https://addons.mozilla.org/fr/firefox/addon/firebug/  <br>
