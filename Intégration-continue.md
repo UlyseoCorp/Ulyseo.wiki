@@ -1,6 +1,8 @@
 Travis est lancer après chaque push, il permet de lancer:
+- La compilation
 - Les tests unitaires et d'intégrations
-- Déployé sur Heroku à chaque push master
+- Coveralls (couverture de code)
+- Déployer sur Heroku à chaque push master
 
 Et donc de vérifier pour chaque pull request:
 - Toujours avoir 80% de couverture de code mini
