@@ -1,4 +1,4 @@
-- Trouver une tache à faire (issue) 
+- Trouver une tache à faire (https://github.com/UlyseoCorp/Ulyseo/issues#boards) 
 - Se l'assigner
 - Créer sa branche
 - Faire le dev
