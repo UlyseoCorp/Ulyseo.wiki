@@ -13,6 +13,10 @@ https://travis-ci.org/UlyseoCorp/Ulyseo <br>
 Couverture des tests pour le code <br>
 https://coveralls.io/github/UlyseoCorp/Ulyseo <br>
 
+## JUnit
+Faire des tests <br>
+http://junit.org/ <br>
+
 ### Spring Boot
 Framework <br>
 http://projects.spring.io/spring-boot/ <br>
