@@ -37,5 +37,5 @@ On clic droit sur le projet dans eclipse, puis team > merge tool <br />
 On résoud les conflits <br />
 git add . <br />
 git commit -am  "merge solve #1" <br />
-git push<br />
+git push origin dev<br />
 
