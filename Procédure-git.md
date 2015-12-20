@@ -9,7 +9,7 @@ Une issue = https://github.com/UlyseoCorp/Ulyseo/issues
 
 git checkout origin dev <br />
 git pull origin dev <br />
-git branch 1-createIdentification <br />
+git branch 1-createIdentification dev <br />
 git checkout 1-createIdentification <br />
 
 ### On commit avec indentification
