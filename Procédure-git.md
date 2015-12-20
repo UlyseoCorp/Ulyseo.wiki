@@ -23,6 +23,7 @@ git push origin 1-createIdentification <br />
 ### Pullrequest
 On va sur https://github.com/UlyseoCorp/Ulyseo <br /> 
 On créer la pull request de sa branche (elle apparait automatiquement en orange normallement après le push d'une branche) <br /> 
+On met le numéro de l'issue à résoudre (ex: Résolution du problème #1 )<br/>
 On vérifie que les jobs travis soit ok <br /> 
 On merge automatiquement si pas de conflits<br /> 
 
